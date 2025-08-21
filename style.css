@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+  
+  body {
+    background-color: #000;
+    color: #fff;
+  }
+  
+  .navbar {
+    width: 100%;
+    padding: 15px 40px;
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffcc00;
+  }
+  
+  .nav-links {
+    display: flex;
+    list-style: none;
+  }
+  
+  .nav-links li {
+    margin: 0 15px;
+  }
+  
+  .nav-links a {
+    color: #fff;
+    font-size: 14px;
+  }
+  
+  .nav-links a:hover {
+    color: #ffcc00;
+  }
+  
+  .right-menu {
+    display: flex;
+    align-items: center;
+  }
+  
+  .language {
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 14px;
+    margin-right: 15px;
+  }
+  
+  .play-btn {
+    background: #ffcc00;
+    color: black;
+    padding: 8px 18px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    
+  }
+  
+  .hero {
+    height: 100vh;
+    background: url('./assets/img/image\ 5\ \(1\).png') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+  }
+  
+  .overlay {
+    text-align: center;
+  }
+  
+  .btn-group {
+    margin-bottom: 20px;
+  }
+  
+  .btn-group .pc {
+    background: #ffcc00;
+    border: none;
+    padding: 10px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 235px;
+    height: 73px;
+    margin-right: 67px;
+  }
+  
+  .btn-group .console {
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 235px;
+    height: 73px;
+  }
+  
+  .hero h1 {
+    background: rgba(255, 204, 0, 0.7);
+    padding: 15px 30px;
+    font-size: 28px;
+    font-weight: bold;
+    width: 750px;
+    height: 202px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  body{
+      background-image: url(./assets/img/image\ 5.png);
+  }
